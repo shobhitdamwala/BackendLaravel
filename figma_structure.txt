@@ -1,0 +1,1266 @@
+[SECTION] Appointments (1590:51257)
+  [FRAME] Appointment Management (1590:51258)
+    [FRAME] Frame 667 (1590:51259)
+      [INSTANCE] Side bar (1590:51260)
+        [FRAME] Frame 4 (I1590:51260;1540:31209)
+          [FRAME] Frame (I1590:51260;1540:31210)
+            [VECTOR] Vector (I1590:51260;1540:31211)
+          [FRAME] Frame 3 (I1590:51260;1540:31212)
+            [RECTANGLE] Rectangle 8 (I1590:51260;1540:31213)
+            [VECTOR] Vector 4 (I1590:51260;1540:31214)
+            [VECTOR] Vector 5 (I1590:51260;1540:31215)
+        [FRAME] Frame 565 (I1590:51260;1540:31216)
+          [INSTANCE] Component 2 (I1590:51260;1540:31217)
+            [FRAME] dashboard-interface 1 (I1590:51260;1540:31217;1456:14348)
+              [GROUP] Icon (I1590:51260;1540:31217;1456:14349)
+                [GROUP] Group (I1590:51260;1540:31217;1456:14350)
+                  [VECTOR] Vector (I1590:51260;1540:31217;1456:14351)
+                [GROUP] Group (I1590:51260;1540:31217;1456:14352)
+                  [VECTOR] Vector (I1590:51260;1540:31217;1456:14353)
+                [GROUP] Group (I1590:51260;1540:31217;1456:14354)
+                  [VECTOR] Vector (I1590:51260;1540:31217;1456:14355)
+                [GROUP] Group (I1590:51260;1540:31217;1456:14356)
+                  [VECTOR] Vector (I1590:51260;1540:31217;1456:14357)
+            [TEXT] Dashboard: "Dashboard"
+          [INSTANCE] Component 1 (I1590:51260;1540:31218)
+            [FRAME] calendar 1 (I1590:51260;1540:31218;1456:14271)
+              [GROUP] Layer 2 (I1590:51260;1540:31218;1456:14272)
+                [VECTOR] Vector (I1590:51260;1540:31218;1456:14273)
+                [VECTOR] Vector (I1590:51260;1540:31218;1456:14274)
+                [VECTOR] Vector (I1590:51260;1540:31218;1456:14275)
+                [VECTOR] Vector (I1590:51260;1540:31218;1456:14276)
+                [VECTOR] Vector (I1590:51260;1540:31218;1456:14277)
+                [VECTOR] Vector (I1590:51260;1540:31218;1456:14278)
+            [TEXT] Appointments: "Appointments"
+          [INSTANCE] Component 1 (I1590:51260;1540:31219)
+            [FRAME] office 1 (I1590:51260;1540:31219;1456:14370)
+              [VECTOR] Vector (I1590:51260;1540:31219;1456:14371)
+            [TEXT] Company Management: "Company Management"
+          [INSTANCE] Component 1 (I1590:51260;1540:31220)
+            [FRAME] group 1 (I1590:51260;1540:31220;1456:14374)
+              [GROUP] Group (I1590:51260;1540:31220;1456:14375)
+                [GROUP] Group (I1590:51260;1540:31220;1456:14376)
+                  [VECTOR] Vector (I1590:51260;1540:31220;1456:14377)
+              [GROUP] Group (I1590:51260;1540:31220;1456:14378)
+                [GROUP] Group (I1590:51260;1540:31220;1456:14379)
+                  [VECTOR] Vector (I1590:51260;1540:31220;1456:14380)
+              [GROUP] Group (I1590:51260;1540:31220;1456:14381)
+                [GROUP] Group (I1590:51260;1540:31220;1456:14382)
+                  [VECTOR] Vector (I1590:51260;1540:31220;1456:14383)
+              [GROUP] Group (I1590:51260;1540:31220;1456:14384)
+                [GROUP] Group (I1590:51260;1540:31220;1456:14385)
+                  [VECTOR] Vector (I1590:51260;1540:31220;1456:14386)
+            [TEXT] Employee Management: "Employee Management"
+          [INSTANCE] Component 1 (I1590:51260;1540:31221)
+            [FRAME] couch 1 (I1590:51260;1540:31221;1456:14389)
+              [VECTOR] Vector (I1590:51260;1540:31221;1456:14390)
+            [TEXT] Room Management: "Room Management"
+          [INSTANCE] Component 1 (I1590:51260;1540:31222)
+            [FRAME] gear 1 (I1590:51260;1540:31222;1456:14393)
+              [VECTOR] Vector (I1590:51260;1540:31222;1456:14394)
+              [VECTOR] Vector (I1590:51260;1540:31222;1456:14395)
+            [TEXT] Service Management: "Service Management"
+          [INSTANCE] Component 1 (I1590:51260;1540:31223)
+            [FRAME] store 1 (I1590:51260;1540:31223;1456:14398)
+              [GROUP] Layer 2 (I1590:51260;1540:31223;1456:14399)
+                [VECTOR] Vector (I1590:51260;1540:31223;1456:14400)
+                [VECTOR] Vector (I1590:51260;1540:31223;1456:14401)
+                [VECTOR] Vector (I1590:51260;1540:31223;1456:14402)
+            [TEXT] Store Management: "Store Management"
+          [INSTANCE] Component 1 (I1590:51260;1540:31224)
+            [FRAME] Frame 448 (I1590:51260;1540:31224;1456:14405)
+              [FRAME] report 1 (I1590:51260;1540:31224;1456:14406)
+                [VECTOR] Vector (I1590:51260;1540:31224;1456:14407)
+                [VECTOR] Vector (I1590:51260;1540:31224;1456:14408)
+                [VECTOR] Vector (I1590:51260;1540:31224;1456:14409)
+                [VECTOR] Vector (I1590:51260;1540:31224;1456:14410)
+                [VECTOR] Vector (I1590:51260;1540:31224;1456:14411)
+                [VECTOR] Vector (I1590:51260;1540:31224;1456:14412)
+              [TEXT] Report Generation: "Report Generation"
+            [FRAME] Frame (I1590:51260;1540:31224;1456:14414)
+              [VECTOR] Vector (I1590:51260;1540:31224;1456:14415)
+      [FRAME] Frame 666 (1590:51261)
+        [FRAME] Frame 5 (1590:51262)
+          [TEXT] Appointments: "Appointments"
+          [FRAME] Frame 488 (1590:51264)
+            [INSTANCE] language (1590:51265)
+              [TEXT] English: "English"
+              [FRAME] Frame (I1590:51265;741:16328)
+                [VECTOR] Vector (I1590:51265;741:16329)
+            [INSTANCE] Profile (1590:51266)
+              [RECTANGLE] Rectangle 11 (I1590:51266;1535:20077)
+              [TEXT] J: "J"
+        [FRAME] Frame 665 (1590:51267)
+          [FRAME] Frame 663 (1590:51268)
+            [FRAME] Frame 527 (1590:51269)
+              [TEXT] Appointment Scheduler: "Appointment Scheduler"
+              [FRAME] Frame 662 (1590:51271)
+                [FRAME] Frame 158 (1590:51272)
+                  [FRAME] select (1590:51273)
+                    [FRAME] Frame 145 (1590:51274)
+                      [FRAME] united-arab-emirates 1 (1590:51275)
+                        [GROUP] Layer 49 (1590:51276)
+                          [VECTOR] Vector (1590:51277)
+                          [VECTOR] Vector (1590:51278)
+                          [VECTOR] Vector (1590:51279)
+                          [VECTOR] Vector (1590:51280)
+                      [TEXT] UAE: "UAE"
+                    [FRAME] Frame (1590:51282)
+                      [VECTOR] Vector (1590:51283)
+                  [FRAME] select (1590:51284)
+                    [TEXT] Magrabi: "Magrabi"
+                    [FRAME] Frame (1590:51286)
+                      [VECTOR] Vector (1590:51287)
+                  [FRAME] select (1590:51288)
+                    [TEXT] Dubai Mall: "Dubai Mall"
+                    [FRAME] Frame (1590:51290)
+                      [VECTOR] Vector (1590:51291)
+                  [FRAME] select (1590:51292)
+                    [TEXT] All: "All"
+                    [FRAME] Frame (1590:51294)
+                      [VECTOR] Vector (1590:51295)
+                  [FRAME] button (1590:51296)
+                    [TEXT] Clear: "Clear"
+                [FRAME] Frame 390 (1590:51298)
+                  [FRAME] Frame 394 (1590:51299)
+                    [FRAME] button (1590:51300)
+                      [FRAME] calendar (4) 1 (1590:51301)
+                        [VECTOR] Vector (1590:51302)
+                      [TEXT] Day: "Day"
+                      [FRAME] i (1590:51304)
+                        [FRAME] svg (1590:51305)
+                          [FRAME] Frame (1590:51306)
+                            [VECTOR] Vector (1590:51307)
+                    [FRAME] button (1590:51308)
+                      [FRAME] week 1 (1590:51309)
+                        [VECTOR] Vector (1590:51310)
+                        [VECTOR] Vector (1590:51311)
+                        [VECTOR] Vector (1590:51312)
+                        [VECTOR] Vector (1590:51313)
+                      [TEXT] Work Week: "Work Week"
+                    [FRAME] button (1590:51315)
+                      [FRAME] week 1 (1590:51316)
+                        [VECTOR] Vector (1590:51317)
+                        [VECTOR] Vector (1590:51318)
+                        [VECTOR] Vector (1590:51319)
+                        [VECTOR] Vector (1590:51320)
+                      [TEXT] Week: "Week"
+                    [FRAME] button (1590:51322)
+                      [FRAME] calendar (5) 1 (1590:51323)
+                        [VECTOR] Vector (1590:51324)
+                      [TEXT] Month: "Month"
+                  [FRAME] button (1590:51326)
+                    [FRAME] i (1590:51327)
+                      [FRAME] svg (1590:51328)
+                        [FRAME] Frame (1590:51329)
+                          [VECTOR] Vector (1590:51330)
+                    [TEXT] 17-07-2025: "17-07-2025"
+                    [FRAME] i (1590:51332)
+                      [FRAME] svg (1590:51333)
+                        [FRAME] Frame (1590:51334)
+                          [VECTOR] Vector (1590:51335)
+          [FRAME] Frame 664 (1590:51336)
+            [FRAME] Frame 669 (1590:51337)
+              [FRAME] Frame 536 (1590:51338)
+                [FRAME] Frame 479 (1590:51339)
+                  [FRAME] Frame 22 (1590:51340)
+                    [FRAME] div (1590:51341)
+                      [FRAME] svg (1590:51342)
+                        [FRAME] Frame (1590:51343)
+                          [VECTOR] Vector (1590:51344)
+                    [FRAME] div (1590:51345)
+                      [TEXT] Total: "Total "
+                      [TEXT] 24: "24"
+                  [FRAME] Frame 28 (1590:51348)
+                    [FRAME] div (1590:51349)
+                      [FRAME] tick 1 (1590:51350)
+                        [VECTOR] Vector (1590:51351)
+                    [FRAME] div (1590:51352)
+                      [TEXT] Completed: "Completed"
+                      [TEXT] 18: "18"
+                  [FRAME] Frame 23 (1590:51355)
+                    [FRAME] div (1590:51356)
+                      [FRAME] pending 1 (1590:51357)
+                        [GROUP] Icon (1590:51358)
+                          [VECTOR] Vector (1590:51359)
+                    [FRAME] div (1590:51360)
+                      [TEXT] Pending: "Pending"
+                      [TEXT] 4: "4"
+                  [FRAME] Frame 24 (1590:51363)
+                    [FRAME] div (1590:51364)
+                      [FRAME] remove-user 1 (1590:51365)
+                        [VECTOR] Vector (1590:51366)
+                        [VECTOR] Vector (1590:51367)
+                        [VECTOR] Vector (1590:51368)
+                    [FRAME] div (1590:51369)
+                      [TEXT] Cancelled: "Cancelled"
+                      [TEXT] 2: "2"
+                  [FRAME] Frame 27 (1590:51372)
+                    [FRAME] div (1590:51373)
+                      [FRAME] invisible 1 (1590:51374)
+                        [GROUP] Group (1590:51375)
+                          [GROUP] Group (1590:51376)
+                            [GROUP] Group (1590:51377)
+                              [VECTOR] Vector (1590:51378)
+                              [VECTOR] Vector (1590:51379)
+                              [VECTOR] Vector (1590:51380)
+                    [FRAME] div (1590:51381)
+                      [TEXT] No Show: "No Show"
+                      [TEXT] 18: "18"
+                [FRAME] Frame 457 (1590:51384)
+                  [FRAME] Frame 392 (1590:51385)
+                    [TEXT] Schedule Calendar: "Schedule Calendar"
+                    [FRAME] Frame 390 (1590:51387)
+                      [FRAME] button (1590:51388)
+                        [FRAME] i (1590:51389)
+                          [FRAME] svg (1590:51390)
+                            [FRAME] Frame (1590:51391)
+                              [VECTOR] Vector (1590:51392)
+                        [TEXT] New Appointment: "New Appointment"
+                  [FRAME] div (1590:51394)
+                    [FRAME] div (1590:51395)
+                      [TEXT] Room Schedule: "Room Schedule"
+                    [FRAME] Frame 668 (1590:51397)
+                      [FRAME] Time (1590:51398)
+                        [FRAME] div (1590:51399)
+                          [FRAME] span (1590:51400)
+                            [TEXT] Time: "Time"
+                        [FRAME] div (1590:51402)
+                          [TEXT] 10:00 AM: "10:00 AM"
+                        [FRAME] div (1590:51404)
+                          [TEXT] 10:30 AM: "10:30 AM"
+                        [FRAME] div (1590:51406)
+                          [TEXT] 11:00 AM: "11:00 AM"
+                        [FRAME] div (1590:51408)
+                          [TEXT] 11:30 AM: "11:30 AM"
+                        [FRAME] div (1590:51410)
+                          [TEXT] 12:00 PM: "12:00 PM"
+                        [FRAME] div (1590:51412)
+                          [TEXT] 12:30 PM: "12:30 PM"
+                        [FRAME] div (1590:51414)
+                          [TEXT] 01:00 PM: "01:00 PM"
+                      [FRAME] Frame 516 (1590:51416)
+                        [FRAME] div (1590:51417)
+                          [TEXT] Eye Test Room: "Eye Test Room"
+                        [FRAME] div (1590:51419)
+                          [LINE] Line 2 (1590:51420)
+                          [FRAME] div (1590:51421)
+                            [TEXT] Eye Test: "Eye Test"
+                            [TEXT] James Carter: "James Carter"
+                            [TEXT] Dr. Batra: "Dr. Batra"
+                        [FRAME] div (1590:51425)
+                          [LINE] Line 3 (1590:51426)
+                          [FRAME] div (1590:51427)
+                            [TEXT] Eye Test: "Eye Test"
+                            [TEXT] Mia Hayes: "Mia Hayes"
+                            [TEXT] Dr. Batra: "Dr. Batra"
+                        [FRAME] div (1590:51431)
+                          [LINE] Line 3 (1590:51432)
+                          [FRAME] div (1590:51433)
+                            [TEXT] Eye Test: "Eye Test"
+                            [TEXT] Charlotte Turner: "Charlotte Turner"
+                            [TEXT] Dr. Batra: "Dr. Batra"
+                        [FRAME] div (1590:51437)
+                          [LINE] Line 3 (1590:51438)
+                          [FRAME] div (1590:51439)
+                            [TEXT] Eye Test: "Eye Test"
+                            [TEXT] Lily Reed: "Lily Reed"
+                            [TEXT] Dr. Vikram: "Dr. Vikram"
+                        [FRAME] div (1590:51443)
+                          [LINE] Line 3 (1590:51444)
+                          [FRAME] div (1590:51445)
+                            [TEXT] Eye Test: "Eye Test"
+                            [TEXT] Ava Clarke: "Ava Clarke"
+                            [TEXT] Dr. Vikram: "Dr. Vikram"
+                        [FRAME] div (1590:51449)
+                          [LINE] Line 3 (1590:51450)
+                          [FRAME] Frame 478 (1590:51451)
+                            [FRAME] div (1590:51452)
+                              [TEXT] Eye Test: "Eye Test"
+                              [TEXT] William Evans: "William Evans"
+                              [TEXT] Dr. Batra: "Dr. Batra"
+                              [LINE] Line 7 (1590:51456)
+                            [FRAME] div (1590:51457)
+                              [TEXT] Eye Test: "Eye Test"
+                              [TEXT] Saanvi Iyer: "Saanvi Iyer"
+                              [TEXT] Dr. Batra: "Dr. Batra"
+                        [FRAME] div (1590:51461)
+                          [LINE] Line 3 (1590:51462)
+                      [FRAME] Frame 517 (1590:51463)
+                        [FRAME] div (1590:51464)
+                          [TEXT] Floor: "Floor"
+                        [FRAME] div (1590:51466)
+                          [LINE] Line 2 (1590:51467)
+                          [FRAME] div (1590:51468)
+                            [TEXT] Stylish: "Stylish"
+                            [TEXT] Maxine Dubois: "Maxine Dubois"
+                            [TEXT] John: "John"
+                        [FRAME] div (1590:51472)
+                          [LINE] Line 3 (1590:51473)
+                          [FRAME] div (1590:51474)
+                            [TEXT] Stylish: "Stylish"
+                            [TEXT] Lucia Delgado: "Lucia Delgado"
+                            [TEXT] John: "John"
+                        [FRAME] div (1590:51478)
+                          [LINE] Line 3 (1590:51479)
+                          [FRAME] div (1590:51480)
+                            [TEXT] Stylish: "Stylish"
+                            [TEXT] Max Davis: "Max Davis"
+                            [TEXT] John: "John"
+                        [FRAME] div (1590:51484)
+                          [LINE] Line 3 (1590:51485)
+                          [FRAME] div (1590:51486)
+                            [TEXT] Stylish: "Stylish"
+                            [TEXT] Marco Silva: "Marco Silva"
+                            [TEXT] Carry: "Carry"
+                        [FRAME] div (1590:51490)
+                          [LINE] Line 3 (1590:51491)
+                          [FRAME] div (1590:51492)
+                            [TEXT] Stylish: "Stylish"
+                            [TEXT] Freya Lindberg: "Freya Lindberg"
+                            [TEXT] Carry: "Carry"
+                        [FRAME] div (1590:51496)
+                          [LINE] Line 3 (1590:51497)
+                          [FRAME] div (1590:51498)
+                            [TEXT] Stylish: "Stylish"
+                            [TEXT] Aisha Rahman: "Aisha Rahman"
+                            [TEXT] Jim: "Jim"
+                        [FRAME] div (1590:51502)
+                          [LINE] Line 3 (1590:51503)
+            [FRAME] Frame 478 (1590:51505)
+              [FRAME] Frame 473 (1590:51506)
+                [RECTANGLE] Rectangle 12 (1590:51507)
+                [TEXT] Completed: "Completed"
+              [FRAME] Frame 476 (1590:51509)
+                [RECTANGLE] Rectangle 12 (1590:51510)
+                [TEXT] Cancelled: "Cancelled"
+              [FRAME] Frame 474 (1590:51512)
+                [RECTANGLE] Rectangle 12 (1590:51513)
+                [TEXT] Pending: "Pending"
+              [FRAME] Frame 475 (1590:51515)
+                [RECTANGLE] Rectangle 12 (1590:51516)
+                [TEXT] No Show: "No Show"
+  [FRAME] Appointment Info (1590:51518)
+    [FRAME] div (1590:51519)
+      [TEXT] Appointment Info: "Appointment Info"
+      [FRAME] button (1590:51521)
+        [FRAME] Frame (1590:51522)
+          [FRAME] Frame (1590:51523)
+            [VECTOR] Vector (1590:51524)
+    [FRAME] Frame 270 (1590:51525)
+      [FRAME] button (1590:51526)
+        [TEXT] Cancel Appointment: "Completed"
+      [FRAME] button (1590:51528)
+        [FRAME] pencil 1 (1590:51529)
+          [VECTOR] Vector (1590:51530)
+          [VECTOR] Vector (1590:51531)
+        [TEXT] Edit: "Edit"
+      [FRAME] button (1590:51533)
+        [TEXT] Close: "Close"
+    [FRAME] Frame 473 (1590:51535)
+      [FRAME] Frame 470 (1590:51536)
+        [FRAME] Frame 174 (1590:51537)
+          [TEXT] Customer Name: "Customer Name"
+          [TEXT] James Carter: "James Carter"
+        [FRAME] Frame 264 (1590:51540)
+          [TEXT] Customer Name: "Services"
+          [TEXT] Eye Test: "Eye Test"
+        [FRAME] Frame 266 (1590:51543)
+          [TEXT] Customer Name: "Service Provider"
+          [FRAME] select (1590:51545)
+            [TEXT] Dr. Batra: "Dr. Batra"
+            [FRAME] Frame (1590:51547)
+              [VECTOR] Vector (1590:51548)
+      [FRAME] Frame 471 (1590:51549)
+        [FRAME] Frame 265 (1590:51550)
+          [TEXT] Customer Name: "Customer’s Phone Number"
+          [TEXT] +96602-6274913: "+96602-6274913"
+        [FRAME] Frame 267 (1590:51553)
+          [TEXT] Customer Name: "Store Name"
+          [TEXT] Magrabi: "Magrabi"
+      [FRAME] Frame 473 (1590:51556)
+        [FRAME] Frame 472 (1590:51557)
+          [FRAME] Frame 265 (1590:51558)
+            [TEXT] Customer Name: "Customer’s Email"
+            [TEXT] JamesCarter@gmail.com: "JamesCarter@gmail.com"
+        [FRAME] Frame 469 (1590:51561)
+          [TEXT] Customer Name: "Room"
+          [TEXT] Eye Test Room: "Eye Test Room"
+    [FRAME] Frame 474 (1590:51564)
+      [FRAME] Frame 261 (1590:51565)
+        [FRAME] Frame 259 (1590:51566)
+          [TEXT] Date: "Date"
+          [TEXT] 17-07-2025: "17-07-2025"
+        [FRAME] Frame 260 (1590:51569)
+          [TEXT] Time: "Time"
+          [TEXT] 10:00 AM - 10:30 AM: "10:00 AM - 10:30 AM"
+      [FRAME] Frame 468 (1590:51572)
+        [FRAME] button (1590:51573)
+          [FRAME] hidden (1) 1 (1590:51574)
+            [GROUP] Layer 16 (1590:51575)
+              [VECTOR] Vector (1590:51576)
+              [VECTOR] Vector (1590:51577)
+              [VECTOR] Vector (1590:51578)
+          [TEXT] No Show: "No Show"
+        [FRAME] button (1590:51580)
+          [TEXT] Cancel Appointment: "Cancel Appointment"
+  [FRAME] Appointment Info (1590:51582)
+    [FRAME] div (1590:51583)
+      [TEXT] Appointment Info: "Appointment Info"
+      [FRAME] button (1590:51585)
+        [FRAME] Frame (1590:51586)
+          [FRAME] Frame (1590:51587)
+            [VECTOR] Vector (1590:51588)
+    [FRAME] Frame 270 (1590:51589)
+      [FRAME] button (1590:51590)
+        [TEXT] Cancel Appointment: "Close"
+      [FRAME] button (1590:51592)
+        [TEXT] Save: "Save"
+    [FRAME] Frame 422 (1590:51594)
+      [FRAME] Frame 419 (1590:51595)
+        [FRAME] Frame 270 (1590:51596)
+          [TEXT] Customer Name: "Customer Name*"
+          [FRAME] select (1590:51598)
+            [TEXT] James Carter: "James Carter"
+        [FRAME] Frame 269 (1590:51600)
+          [TEXT] Customer Name: "Services*"
+          [FRAME] select (1590:51602)
+            [TEXT] Eye Test: "Eye Test"
+            [FRAME] Frame (1590:51604)
+              [VECTOR] Vector (1590:51605)
+        [FRAME] Frame 266 (1590:51606)
+          [TEXT] Customer Name: "Service Provider"
+          [FRAME] select (1590:51608)
+            [TEXT] Dr. Batra: "Dr. Batra"
+            [FRAME] Frame (1590:51610)
+              [VECTOR] Vector (1590:51611)
+      [FRAME] Frame 420 (1590:51612)
+        [FRAME] Frame 270 (1590:51613)
+          [TEXT] Customer Name: "Customer’s Phone Number*"
+          [FRAME] select (1590:51615)
+            [TEXT] +96602-6274913: "+96602-6274913"
+        [FRAME] Frame 271 (1590:51617)
+          [TEXT] Customer Name: "Store name*"
+          [FRAME] select (1590:51619)
+            [TEXT] Magrabi: "Magrabi"
+            [FRAME] Frame (1590:51621)
+              [VECTOR] Vector (1590:51622)
+      [FRAME] Frame 422 (1590:51623)
+        [FRAME] Frame 270 (1590:51624)
+          [TEXT] Customer Name: "Customer’s Email*"
+          [FRAME] select (1590:51626)
+            [TEXT] JamesCarter@gmail.com: "JamesCarter@gmail.com"
+        [FRAME] Frame 421 (1590:51628)
+          [TEXT] Customer Name: "Room*"
+          [FRAME] select (1590:51630)
+            [TEXT] Eye Test Room: "Eye Test Room"
+            [FRAME] Frame (1590:51632)
+              [VECTOR] Vector (1590:51633)
+    [FRAME] Frame 262 (1590:51634)
+      [FRAME] Frame 261 (1590:51635)
+        [FRAME] Frame 259 (1590:51636)
+          [TEXT] Date*: "Date*"
+          [FRAME] select (1590:51638)
+            [FRAME] calendar (1) 1 (1590:51639)
+              [VECTOR] Vector (1590:51640)
+              [VECTOR] Vector (1590:51641)
+              [VECTOR] Vector (1590:51642)
+              [VECTOR] Vector (1590:51643)
+            [TEXT] 17-07-2025: "17-07-2025"
+        [FRAME] Frame 260 (1590:51645)
+          [TEXT] Time*: "Time*"
+          [FRAME] Frame 274 (1590:51647)
+            [FRAME] select (1590:51648)
+              [FRAME] clock (2) 1 (1590:51649)
+                [GROUP] Group (1590:51650)
+                  [GROUP] Group (1590:51651)
+                    [VECTOR] Vector (1590:51652)
+                [GROUP] Group (1590:51653)
+                  [GROUP] Group (1590:51654)
+                    [VECTOR] Vector (1590:51655)
+              [TEXT] 09:20 AM - 09:40 AM: "09:20 AM - 09:40 AM"
+  [FRAME] New Appointment (1590:51657)
+    [FRAME] div (1590:51658)
+      [TEXT] Appointment Info: "New Appointment"
+      [FRAME] button (1590:51660)
+        [FRAME] Frame (1590:51661)
+          [FRAME] Frame (1590:51662)
+            [VECTOR] Vector (1590:51663)
+    [FRAME] Frame 270 (1590:51664)
+      [FRAME] button (1590:51665)
+        [TEXT] Cancel Appointment: "Close"
+      [FRAME] button (1590:51667)
+        [TEXT] Create Appointment: "Create Appointment"
+    [FRAME] Frame 422 (1590:51669)
+      [FRAME] Frame 419 (1590:51670)
+        [FRAME] Frame 174 (1590:51671)
+          [TEXT] Customer Name: "Customer Name*"
+          [FRAME] select (1590:51673)
+            [TEXT] James Carter: "James Carter"
+        [FRAME] Frame 269 (1590:51675)
+          [TEXT] Customer Name: "Services*"
+          [FRAME] select (1590:51677)
+            [TEXT] Eye Test: "Eye Test"
+            [FRAME] Frame (1590:51679)
+              [VECTOR] Vector (1590:51680)
+        [FRAME] Frame 266 (1590:51681)
+          [TEXT] Customer Name: "Service Provider"
+          [FRAME] select (1590:51683)
+            [TEXT] Dr. Batra: "Dr. Batra"
+            [FRAME] Frame (1590:51685)
+              [VECTOR] Vector (1590:51686)
+      [FRAME] Frame 420 (1590:51687)
+        [FRAME] Frame 270 (1590:51688)
+          [TEXT] Customer Name: "Customer’s Phone Number*"
+          [FRAME] select (1590:51690)
+            [TEXT] +96602-6274913: "+96602-6274913"
+        [FRAME] Frame 271 (1590:51692)
+          [TEXT] Customer Name: "Store name*"
+          [FRAME] select (1590:51694)
+            [TEXT] Magrabi: "Magrabi"
+            [FRAME] Frame (1590:51696)
+              [VECTOR] Vector (1590:51697)
+      [FRAME] Frame 422 (1590:51698)
+        [FRAME] Frame 270 (1590:51699)
+          [TEXT] Customer Name: "Customer’s Email*"
+          [FRAME] select (1590:51701)
+            [TEXT] JamesCarter@gmail.com: "JamesCarter@gmail.com"
+        [FRAME] Frame 421 (1590:51703)
+          [TEXT] Customer Name: "Room*"
+          [FRAME] select (1590:51705)
+            [TEXT] Eye Test Room: "Eye Test Room"
+            [FRAME] Frame (1590:51707)
+              [VECTOR] Vector (1590:51708)
+    [FRAME] Frame 262 (1590:51709)
+      [FRAME] Frame 262 (1590:51710)
+        [FRAME] Frame 259 (1590:51711)
+          [TEXT] Date*: "Date*"
+          [FRAME] select (1590:51713)
+            [FRAME] calendar (1) 1 (1590:51714)
+              [VECTOR] Vector (1590:51715)
+              [VECTOR] Vector (1590:51716)
+              [VECTOR] Vector (1590:51717)
+              [VECTOR] Vector (1590:51718)
+            [TEXT] 17-07-2025: "17-07-2025"
+        [FRAME] Frame 260 (1590:51720)
+          [TEXT] Time*: "Time*"
+          [FRAME] Frame 274 (1590:51722)
+            [FRAME] select (1590:51723)
+              [FRAME] clock (2) 1 (1590:51724)
+                [GROUP] Group (1590:51725)
+                  [GROUP] Group (1590:51726)
+                    [VECTOR] Vector (1590:51727)
+                [GROUP] Group (1590:51728)
+                  [GROUP] Group (1590:51729)
+                    [VECTOR] Vector (1590:51730)
+              [TEXT] 09:20 AM - 09:40 AM: "09:20 AM - 09:40 AM"
+  [FRAME] Appointment Management (1590:51732)
+    [FRAME] Frame 670 (1590:51733)
+      [INSTANCE] Side bar (1590:51734)
+        [FRAME] Frame 4 (I1590:51734;1540:31209)
+          [FRAME] Frame (I1590:51734;1540:31210)
+            [VECTOR] Vector (I1590:51734;1540:31211)
+          [FRAME] Frame 3 (I1590:51734;1540:31212)
+            [RECTANGLE] Rectangle 8 (I1590:51734;1540:31213)
+            [VECTOR] Vector 4 (I1590:51734;1540:31214)
+            [VECTOR] Vector 5 (I1590:51734;1540:31215)
+        [FRAME] Frame 565 (I1590:51734;1540:31216)
+          [INSTANCE] Component 2 (I1590:51734;1540:31217)
+            [FRAME] dashboard-interface 1 (I1590:51734;1540:31217;1456:14348)
+              [GROUP] Icon (I1590:51734;1540:31217;1456:14349)
+                [GROUP] Group (I1590:51734;1540:31217;1456:14350)
+                  [VECTOR] Vector (I1590:51734;1540:31217;1456:14351)
+                [GROUP] Group (I1590:51734;1540:31217;1456:14352)
+                  [VECTOR] Vector (I1590:51734;1540:31217;1456:14353)
+                [GROUP] Group (I1590:51734;1540:31217;1456:14354)
+                  [VECTOR] Vector (I1590:51734;1540:31217;1456:14355)
+                [GROUP] Group (I1590:51734;1540:31217;1456:14356)
+                  [VECTOR] Vector (I1590:51734;1540:31217;1456:14357)
+            [TEXT] Dashboard: "Dashboard"
+          [INSTANCE] Component 1 (I1590:51734;1540:31218)
+            [FRAME] calendar 1 (I1590:51734;1540:31218;1456:14271)
+              [GROUP] Layer 2 (I1590:51734;1540:31218;1456:14272)
+                [VECTOR] Vector (I1590:51734;1540:31218;1456:14273)
+                [VECTOR] Vector (I1590:51734;1540:31218;1456:14274)
+                [VECTOR] Vector (I1590:51734;1540:31218;1456:14275)
+                [VECTOR] Vector (I1590:51734;1540:31218;1456:14276)
+                [VECTOR] Vector (I1590:51734;1540:31218;1456:14277)
+                [VECTOR] Vector (I1590:51734;1540:31218;1456:14278)
+            [TEXT] Appointments: "Appointments"
+          [INSTANCE] Component 1 (I1590:51734;1540:31219)
+            [FRAME] office 1 (I1590:51734;1540:31219;1456:14370)
+              [VECTOR] Vector (I1590:51734;1540:31219;1456:14371)
+            [TEXT] Company Management: "Company Management"
+          [INSTANCE] Component 1 (I1590:51734;1540:31220)
+            [FRAME] group 1 (I1590:51734;1540:31220;1456:14374)
+              [GROUP] Group (I1590:51734;1540:31220;1456:14375)
+                [GROUP] Group (I1590:51734;1540:31220;1456:14376)
+                  [VECTOR] Vector (I1590:51734;1540:31220;1456:14377)
+              [GROUP] Group (I1590:51734;1540:31220;1456:14378)
+                [GROUP] Group (I1590:51734;1540:31220;1456:14379)
+                  [VECTOR] Vector (I1590:51734;1540:31220;1456:14380)
+              [GROUP] Group (I1590:51734;1540:31220;1456:14381)
+                [GROUP] Group (I1590:51734;1540:31220;1456:14382)
+                  [VECTOR] Vector (I1590:51734;1540:31220;1456:14383)
+              [GROUP] Group (I1590:51734;1540:31220;1456:14384)
+                [GROUP] Group (I1590:51734;1540:31220;1456:14385)
+                  [VECTOR] Vector (I1590:51734;1540:31220;1456:14386)
+            [TEXT] Employee Management: "Employee Management"
+          [INSTANCE] Component 1 (I1590:51734;1540:31221)
+            [FRAME] couch 1 (I1590:51734;1540:31221;1456:14389)
+              [VECTOR] Vector (I1590:51734;1540:31221;1456:14390)
+            [TEXT] Room Management: "Room Management"
+          [INSTANCE] Component 1 (I1590:51734;1540:31222)
+            [FRAME] gear 1 (I1590:51734;1540:31222;1456:14393)
+              [VECTOR] Vector (I1590:51734;1540:31222;1456:14394)
+              [VECTOR] Vector (I1590:51734;1540:31222;1456:14395)
+            [TEXT] Service Management: "Service Management"
+          [INSTANCE] Component 1 (I1590:51734;1540:31223)
+            [FRAME] store 1 (I1590:51734;1540:31223;1456:14398)
+              [GROUP] Layer 2 (I1590:51734;1540:31223;1456:14399)
+                [VECTOR] Vector (I1590:51734;1540:31223;1456:14400)
+                [VECTOR] Vector (I1590:51734;1540:31223;1456:14401)
+                [VECTOR] Vector (I1590:51734;1540:31223;1456:14402)
+            [TEXT] Store Management: "Store Management"
+          [INSTANCE] Component 1 (I1590:51734;1540:31224)
+            [FRAME] Frame 448 (I1590:51734;1540:31224;1456:14405)
+              [FRAME] report 1 (I1590:51734;1540:31224;1456:14406)
+                [VECTOR] Vector (I1590:51734;1540:31224;1456:14407)
+                [VECTOR] Vector (I1590:51734;1540:31224;1456:14408)
+                [VECTOR] Vector (I1590:51734;1540:31224;1456:14409)
+                [VECTOR] Vector (I1590:51734;1540:31224;1456:14410)
+                [VECTOR] Vector (I1590:51734;1540:31224;1456:14411)
+                [VECTOR] Vector (I1590:51734;1540:31224;1456:14412)
+              [TEXT] Report Generation: "Report Generation"
+            [FRAME] Frame (I1590:51734;1540:31224;1456:14414)
+              [VECTOR] Vector (I1590:51734;1540:31224;1456:14415)
+      [FRAME] Frame 667 (1590:51735)
+        [FRAME] Frame 5 (1590:51736)
+          [TEXT] Appointments: "Appointments"
+          [FRAME] Frame 488 (1590:51738)
+            [INSTANCE] language (1590:51739)
+              [TEXT] English: "English"
+              [FRAME] Frame (I1590:51739;741:16328)
+                [VECTOR] Vector (I1590:51739;741:16329)
+            [INSTANCE] Profile (1590:51740)
+              [RECTANGLE] Rectangle 11 (I1590:51740;1535:20077)
+              [TEXT] J: "J"
+        [FRAME] Frame 665 (1590:51741)
+          [FRAME] Frame 663 (1590:51742)
+            [FRAME] Frame 527 (1590:51743)
+              [TEXT] Appointment Scheduler: "Appointment Scheduler"
+              [FRAME] Frame 662 (1590:51745)
+                [FRAME] Frame 158 (1590:51746)
+                  [FRAME] select (1590:51747)
+                    [FRAME] Frame 145 (1590:51748)
+                      [FRAME] united-arab-emirates 1 (1590:51749)
+                        [GROUP] Layer 49 (1590:51750)
+                          [VECTOR] Vector (1590:51751)
+                          [VECTOR] Vector (1590:51752)
+                          [VECTOR] Vector (1590:51753)
+                          [VECTOR] Vector (1590:51754)
+                      [TEXT] UAE: "UAE"
+                    [FRAME] Frame (1590:51756)
+                      [VECTOR] Vector (1590:51757)
+                  [FRAME] select (1590:51758)
+                    [TEXT] Magrabi: "Magrabi"
+                    [FRAME] Frame (1590:51760)
+                      [VECTOR] Vector (1590:51761)
+                  [FRAME] select (1590:51762)
+                    [TEXT] Dubai Mall: "Dubai Mall"
+                    [FRAME] Frame (1590:51764)
+                      [VECTOR] Vector (1590:51765)
+                  [FRAME] select (1590:51766)
+                    [TEXT] All: "All"
+                    [FRAME] Frame (1590:51768)
+                      [VECTOR] Vector (1590:51769)
+                  [FRAME] button (1590:51770)
+                    [TEXT] Clear: "Clear"
+                [FRAME] Frame 390 (1590:51772)
+                  [FRAME] Frame 394 (1590:51773)
+                    [FRAME] button (1590:51774)
+                      [FRAME] calendar (4) 1 (1590:51775)
+                        [VECTOR] Vector (1590:51776)
+                      [TEXT] Day: "Day"
+                      [FRAME] i (1590:51778)
+                        [FRAME] svg (1590:51779)
+                          [FRAME] Frame (1590:51780)
+                            [VECTOR] Vector (1590:51781)
+                    [FRAME] button (1590:51782)
+                      [FRAME] week 1 (1590:51783)
+                        [VECTOR] Vector (1590:51784)
+                        [VECTOR] Vector (1590:51785)
+                        [VECTOR] Vector (1590:51786)
+                        [VECTOR] Vector (1590:51787)
+                      [TEXT] Work Week: "Work Week"
+                    [FRAME] button (1590:51789)
+                      [FRAME] week 1 (1590:51790)
+                        [VECTOR] Vector (1590:51791)
+                        [VECTOR] Vector (1590:51792)
+                        [VECTOR] Vector (1590:51793)
+                        [VECTOR] Vector (1590:51794)
+                      [TEXT] Week: "Week"
+                    [FRAME] button (1590:51796)
+                      [FRAME] calendar (5) 1 (1590:51797)
+                        [VECTOR] Vector (1590:51798)
+                      [TEXT] Month: "Month"
+                  [FRAME] button (1590:51800)
+                    [FRAME] i (1590:51801)
+                      [FRAME] svg (1590:51802)
+                        [FRAME] Frame (1590:51803)
+                          [VECTOR] Vector (1590:51804)
+                    [TEXT] 17-07-2025: "17-07-2025"
+                    [FRAME] i (1590:51806)
+                      [FRAME] svg (1590:51807)
+                        [FRAME] Frame (1590:51808)
+                          [VECTOR] Vector (1590:51809)
+          [FRAME] Frame 664 (1590:51810)
+            [FRAME] Frame 669 (1590:51811)
+              [FRAME] Frame 536 (1590:51812)
+                [FRAME] Frame 479 (1590:51813)
+                  [FRAME] Frame 22 (1590:51814)
+                    [FRAME] div (1590:51815)
+                      [FRAME] svg (1590:51816)
+                        [FRAME] Frame (1590:51817)
+                          [VECTOR] Vector (1590:51818)
+                    [FRAME] div (1590:51819)
+                      [TEXT] Total: "Total "
+                      [TEXT] 24: "24"
+                  [FRAME] Frame 28 (1590:51822)
+                    [FRAME] div (1590:51823)
+                      [FRAME] tick 1 (1590:51824)
+                        [VECTOR] Vector (1590:51825)
+                    [FRAME] div (1590:51826)
+                      [TEXT] Completed: "Completed"
+                      [TEXT] 18: "18"
+                  [FRAME] Frame 23 (1590:51829)
+                    [FRAME] div (1590:51830)
+                      [FRAME] pending 1 (1590:51831)
+                        [GROUP] Icon (1590:51832)
+                          [VECTOR] Vector (1590:51833)
+                    [FRAME] div (1590:51834)
+                      [TEXT] Pending: "Pending"
+                      [TEXT] 4: "4"
+                  [FRAME] Frame 24 (1590:51837)
+                    [FRAME] div (1590:51838)
+                      [FRAME] remove-user 1 (1590:51839)
+                        [VECTOR] Vector (1590:51840)
+                        [VECTOR] Vector (1590:51841)
+                        [VECTOR] Vector (1590:51842)
+                    [FRAME] div (1590:51843)
+                      [TEXT] Cancelled: "Cancelled"
+                      [TEXT] 2: "2"
+                  [FRAME] Frame 27 (1590:51846)
+                    [FRAME] div (1590:51847)
+                      [FRAME] invisible 1 (1590:51848)
+                        [GROUP] Group (1590:51849)
+                          [GROUP] Group (1590:51850)
+                            [GROUP] Group (1590:51851)
+                              [VECTOR] Vector (1590:51852)
+                              [VECTOR] Vector (1590:51853)
+                              [VECTOR] Vector (1590:51854)
+                    [FRAME] div (1590:51855)
+                      [TEXT] No Show: "No Show"
+                      [TEXT] 18: "18"
+                [FRAME] Frame 457 (1590:51858)
+                  [FRAME] Frame 392 (1590:51859)
+                    [TEXT] Schedule Calendar: "Schedule Calendar"
+                    [FRAME] Frame 390 (1590:51861)
+                      [FRAME] button (1590:51862)
+                        [FRAME] i (1590:51863)
+                          [FRAME] svg (1590:51864)
+                            [FRAME] Frame (1590:51865)
+                              [VECTOR] Vector (1590:51866)
+                        [TEXT] New Appointment: "New Appointment"
+                  [FRAME] div (1590:51868)
+                    [FRAME] div (1590:51869)
+                      [TEXT] Room Schedule: "Room Schedule"
+                    [FRAME] calendar (1590:51871)
+                      [FRAME] Time (1590:51872)
+                        [FRAME] div (1590:51873)
+                          [FRAME] span (1590:51874)
+                            [TEXT] Time: "Time"
+                        [FRAME] div (1590:51876)
+                          [TEXT] 10:00 AM: "10:00 AM"
+                        [FRAME] div (1590:51878)
+                          [TEXT] 10:30 AM: "10:30 AM"
+                        [FRAME] div (1590:51880)
+                          [TEXT] 11:00 AM: "11:00 AM"
+                        [FRAME] div (1590:51882)
+                          [TEXT] 11:30 AM: "11:30 AM"
+                        [FRAME] div (1590:51884)
+                          [TEXT] 12:00 PM: "12:00 PM"
+                        [FRAME] div (1590:51886)
+                          [TEXT] 12:30 PM: "12:30 PM"
+                        [FRAME] div (1590:51888)
+                          [TEXT] 01:00 PM: "01:00 PM"
+                      [FRAME] Calendar (1590:51890)
+                        [FRAME]  Floor (1590:51891)
+                          [FRAME] div (1590:51892)
+                            [TEXT] Floor: "Floor"
+                          [FRAME] Week (1590:51894)
+                            [FRAME] Sun (1590:51895)
+                              [FRAME] div (1590:51896)
+                                [TEXT] Sun - 13/7/2025: "Sun - 13/7/2025"
+                              [FRAME] div (1590:51898)
+                                [LINE] Line 2 (1590:51899)
+                                [FRAME] div (1590:51900)
+                                  [TEXT] Stylish: "Stylish"
+                                  [TEXT] Maxine Dubois: "Maxine Dubois"
+                                  [TEXT] John: "John"
+                              [FRAME] div (1590:51904)
+                                [LINE] Line 2 (1590:51905)
+                              [FRAME] div (1590:51906)
+                                [LINE] Line 2 (1590:51907)
+                                [FRAME] Frame 478 (1590:51908)
+                                  [FRAME] div (1590:51909)
+                                    [TEXT] Stylish: "Stylish"
+                                    [TEXT] Max Davis: "Max Davis"
+                                    [TEXT] John: "John"
+                                  [FRAME] div (1590:51913)
+                                    [TEXT] Stylish: "Stylish"
+                                    [TEXT] Marco Silva: "Marco Silva"
+                                    [TEXT] Carry: "Carry"
+                                  [FRAME] div (1590:51917)
+                                    [TEXT] Stylish: "Stylish"
+                                    [TEXT] Rafael Mendes: "Rafael Mendes"
+                                    [TEXT] Jim: "Jim"
+                              [FRAME] div (1590:51921)
+                                [LINE] Line 2 (1590:51922)
+                                [FRAME] Frame 478 (1590:51923)
+                                  [FRAME] div (1590:51924)
+                                    [TEXT] Stylish: "Stylish"
+                                    [TEXT] Elias Sorensen: "Elias Sorensen"
+                                    [TEXT] John: "John"
+                                  [FRAME] div (1590:51928)
+                                    [TEXT] Stylish: "Stylish"
+                                    [TEXT] Lucia Delgado: "Lucia Delgado"
+                                    [TEXT] Carry: "Carry"
+                              [FRAME] div (1590:51932)
+                                [LINE] Line 2 (1590:51933)
+                                [FRAME] div (1590:51934)
+                                  [TEXT] Stylish: "Stylish"
+                                  [TEXT] Aisha Rahman: "Aisha Rahman"
+                                  [TEXT] John: "John"
+                              [FRAME] div (1590:51938)
+                                [LINE] Line 2 (1590:51939)
+                                [FRAME] div (1590:51940)
+                                  [TEXT] Stylish: "Stylish"
+                                  [TEXT] Jonas Becker: "Jonas Becker"
+                                  [TEXT] Jim: "Jim"
+                              [FRAME] div (1590:51944)
+                                [LINE] Line 2 (1590:51945)
+                            [FRAME] Mon (1590:51946)
+                              [FRAME] div (1590:51947)
+                                [TEXT] Mon - 14/7/2025: "Mon - 14/7/2025"
+                              [FRAME] div (1590:51949)
+                                [LINE] Line 2 (1590:51950)
+                                [FRAME] div (1590:51951)
+                                  [TEXT] Stylish: "Stylish"
+                                  [TEXT] Ines Dubois: "Ines Dubois"
+                                  [TEXT] Carry: "Carry"
+                              [FRAME] div (1590:51955)
+                                [LINE] Line 2 (1590:51956)
+                              [FRAME] div (1590:51957)
+                                [LINE] Line 2 (1590:51958)
+                                [FRAME] div (1590:51959)
+                                  [TEXT] Stylish: "Stylish"
+                                  [TEXT] Ayaan Qureshi: "Ayaan Qureshi"
+                                  [TEXT] Carry: "Carry"
+                              [FRAME] div (1590:51963)
+                                [LINE] Line 2 (1590:51964)
+                                [FRAME] Frame 479 (1590:51965)
+                                  [FRAME] div (1590:51966)
+                                    [TEXT] Stylish: "Stylish"
+                                    [TEXT] Lila Hassan: "Lila Hassan"
+                                    [TEXT] John: "John"
+                                  [FRAME] div (1590:51970)
+                                    [TEXT] Stylish: "Stylish"
+                                    [TEXT] Lucia Delgado: "Lucia Delgado"
+                                    [TEXT] Carry: "Carry"
+                                  [FRAME] div (1590:51974)
+                                    [TEXT] Stylish: "Stylish"
+                                    [TEXT] Viktor Orlov: "Viktor Orlov"
+                                    [TEXT] Jim: "Jim"
+                              [FRAME] div (1590:51978)
+                                [LINE] Line 2 (1590:51979)
+                              [FRAME] div (1590:51980)
+                                [LINE] Line 2 (1590:51981)
+                              [FRAME] div (1590:51982)
+                                [LINE] Line 2 (1590:51983)
+                                [FRAME] Frame 479 (1590:51984)
+                                  [FRAME] div (1590:51985)
+                                    [TEXT] Stylish: "Stylish"
+                                    [TEXT] Sienna Moreau: "Sienna Moreau"
+                                    [TEXT] John: "John"
+                                  [FRAME] div (1590:51989)
+                                    [TEXT] Stylish: "Stylish"
+                                    [TEXT] Viktor Orlov: "Viktor Orlov"
+                                    [TEXT] Jim: "Jim"
+                            [FRAME] Tues (1590:51993)
+                              [FRAME] div (1590:51994)
+                                [TEXT] Tue - 15/7/2025: "Tue - 15/7/2025"
+                              [FRAME] div (1590:51996)
+                                [LINE] Line 2 (1590:51997)
+                                [FRAME] div (1590:51998)
+                                  [TEXT] Stylish: "Stylish"
+                                  [TEXT] Freya Nilsson: "Freya Nilsson"
+                                  [TEXT] Carry: "Carry"
+                              [FRAME] div (1590:52002)
+                                [LINE] Line 2 (1590:52003)
+                                [FRAME] div (1590:52004)
+                                  [TEXT] Stylish: "Stylish"
+                                  [TEXT] Leila Haddad: "Leila Haddad"
+                                  [TEXT] Jim: "Jim"
+                              [FRAME] div (1590:52008)
+                                [LINE] Line 2 (1590:52009)
+                              [FRAME] div (1590:52010)
+                                [LINE] Line 2 (1590:52011)
+                                [FRAME] Frame 478 (1590:52012)
+                              [FRAME] div (1590:52013)
+                                [LINE] Line 2 (1590:52014)
+                              [FRAME] div (1590:52015)
+                                [LINE] Line 2 (1590:52016)
+                              [FRAME] div (1590:52017)
+                                [LINE] Line 2 (1590:52018)
+                            [FRAME] Wed (1590:52019)
+                              [FRAME] div (1590:52020)
+                                [TEXT] Wed - 16/7/2025: "Wed - 16/7/2025"
+                              [FRAME] div (1590:52022)
+                                [LINE] Line 2 (1590:52023)
+                                [FRAME] Frame 479 (1590:52024)
+                                  [FRAME] div (1590:52025)
+                                    [TEXT] Stylish: "Stylish"
+                                    [TEXT] Hana Yamada: "Hana Yamada"
+                                    [TEXT] John: "John"
+                                  [FRAME] div (1590:52029)
+                                    [TEXT] Stylish: "Stylish"
+                                    [TEXT] Karim El-Masri: "Karim El-Masri"
+                                    [TEXT] Carry: "Carry"
+                              [FRAME] div (1590:52033)
+                                [LINE] Line 2 (1590:52034)
+                              [FRAME] div (1590:52035)
+                                [LINE] Line 2 (1590:52036)
+                                [FRAME] Frame 479 (1590:52037)
+                                  [FRAME] div (1590:52038)
+                                    [TEXT] Stylish: "Stylish"
+                                    [TEXT] Sofia Petrova: "Sofia Petrova"
+                                    [TEXT] John: "John"
+                                  [FRAME] div (1590:52042)
+                                    [TEXT] Stylish: "Stylish"
+                                    [TEXT] Aisha Noor: "Aisha Noor"
+                                    [TEXT] Carry: "Carry"
+                              [FRAME] div (1590:52046)
+                                [LINE] Line 2 (1590:52047)
+                                [FRAME] div (1590:52048)
+                                  [TEXT] Stylish: "Stylish"
+                                  [TEXT] Mila Kowalski: "Mila Kowalski"
+                                  [TEXT] John: "John"
+                              [FRAME] div (1590:52052)
+                                [LINE] Line 2 (1590:52053)
+                                [FRAME] div (1590:52054)
+                                  [TEXT] Stylish: "Stylish"
+                                  [TEXT] Rami Al-Fayed: "Rami Al-Fayed"
+                                  [TEXT] Carry: "Carry"
+                              [FRAME] div (1590:52058)
+                                [LINE] Line 2 (1590:52059)
+                                [FRAME] div (1590:52060)
+                                  [TEXT] Stylish: "Stylish"
+                                  [TEXT] Rami Suleiman: "Rami Suleiman"
+                                  [TEXT] Carry: "Carry"
+                                [FRAME] div (1590:52064)
+                                  [TEXT] Stylish: "Stylish"
+                                  [TEXT] Emilia Novak: "Emilia Novak"
+                                  [TEXT] Jim: "Jim"
+                              [FRAME] div (1590:52068)
+                                [LINE] Line 2 (1590:52069)
+                                [FRAME] div (1590:52070)
+                                  [TEXT] Stylish: "Stylish"
+                                  [TEXT] Amir Reza: "Amir Reza"
+                                  [TEXT] Jim: "Jim"
+                            [FRAME] thu (1590:52074)
+                              [FRAME] div (1590:52075)
+                                [TEXT] Thu - 17/7/2025: "Thu - 17/7/2025"
+                              [FRAME] div (1590:52077)
+                                [LINE] Line 2 (1590:52078)
+                                [FRAME] Frame 479 (1590:52079)
+                                  [FRAME] div (1590:52080)
+                                    [TEXT] Stylish: "Stylish"
+                                    [TEXT] Leila Azizi: "Leila Azizi"
+                                    [TEXT] John: "John"
+                                  [FRAME] div (1590:52084)
+                                    [TEXT] Stylish: "Stylish"
+                                    [TEXT] Joon Park: "Joon Park"
+                                    [TEXT] Carry: "Carry"
+                              [FRAME] div (1590:52088)
+                                [LINE] Line 2 (1590:52089)
+                                [FRAME] div (1590:52090)
+                                  [TEXT] Stylish: "Stylish"
+                                  [TEXT] Fatima Zahra: "Fatima Zahra"
+                                  [TEXT] Jim: "Jim"
+                              [FRAME] div (1590:52094)
+                                [LINE] Line 2 (1590:52095)
+                              [FRAME] div (1590:52096)
+                                [LINE] Line 2 (1590:52097)
+                                [FRAME] div (1590:52098)
+                                  [TEXT] Stylish: "Stylish"
+                                  [TEXT] Aisha Noor: "Aisha Noor"
+                                  [TEXT] John: "John"
+                              [FRAME] div (1590:52102)
+                                [LINE] Line 2 (1590:52103)
+                              [FRAME] div (1590:52104)
+                                [LINE] Line 2 (1590:52105)
+                                [FRAME] div (1590:52106)
+                                  [TEXT] Stylish: "Stylish"
+                                  [TEXT] Elena Markovic: "Elena Markovic"
+                                  [TEXT] Carry: "Carry"
+                              [FRAME] div (1590:52110)
+                                [LINE] Line 2 (1590:52111)
+                                [FRAME] Frame 480 (1590:52112)
+                                [FRAME] div (1590:52113)
+                                  [TEXT] Stylish: "Stylish"
+                                  [TEXT] Freya Lindberg: "Freya Lindberg"
+                                  [TEXT] Jim: "Jim"
+                        [FRAME] Eye Test Room (1590:52117)
+                          [FRAME] div (1590:52118)
+                            [TEXT] Eye Test Room: "Eye Test Room"
+                          [FRAME] Room 1 (1590:52120)
+                            [FRAME] Week 1 (1590:52121)
+                              [FRAME] Sun (1590:52122)
+                                [FRAME] div (1590:52123)
+                                  [TEXT] Sun - 13/7/2025: "Sun - 13/7/2025"
+                                [FRAME] div (1590:52125)
+                                  [LINE] Line 2 (1590:52126)
+                                  [FRAME] div (1590:52127)
+                                    [TEXT] Eye Test: "Eye Test"
+                                    [TEXT] James Carter: "James Carter"
+                                    [TEXT] Dr. Batra: "Dr. Batra"
+                                [FRAME] div (1590:52131)
+                                  [LINE] Line 2 (1590:52132)
+                                  [FRAME] div (1590:52133)
+                                    [TEXT] Eye Test: "Eye Test"
+                                    [TEXT] Sofia Ramirez: "Sofia Ramirez"
+                                    [TEXT] Dr. Vikram: "Dr. Vikram"
+                                [FRAME] div (1590:52137)
+                                  [LINE] Line 2 (1590:52138)
+                                [FRAME] div (1590:52139)
+                                  [LINE] Line 2 (1590:52140)
+                                  [FRAME] div (1590:52141)
+                                    [TEXT] Eye Test: "Eye Test"
+                                    [TEXT] Ava Clarke: "Ava Clarke"
+                                    [TEXT] Dr. Batra: "Dr. Batra"
+                                [FRAME] div (1590:52145)
+                                  [LINE] Line 2 (1590:52146)
+                                  [FRAME] div (1590:52147)
+                                    [TEXT] Eye Test: "Eye Test"
+                                    [TEXT] Selin Demir: "Selin Demir"
+                                    [TEXT] Dr. Vikram: "Dr. Vikram"
+                                [FRAME] div (1590:52151)
+                                  [LINE] Line 2 (1590:52152)
+                                  [FRAME] div (1590:52153)
+                                    [TEXT] Eye Test: "Eye Test"
+                                    [TEXT] Noah Fischer: "Noah Fischer"
+                                    [TEXT] Dr. Batra: "Dr. Batra"
+                                [FRAME] div (1590:52157)
+                                  [LINE] Line 2 (1590:52158)
+                              [FRAME] Mon (1590:52159)
+                                [FRAME] div (1590:52160)
+                                  [TEXT] Mon - 14/7/2025: "Mon - 14/7/2025"
+                                [FRAME] div (1590:52162)
+                                  [LINE] Line 2 (1590:52163)
+                                  [FRAME] div (1590:52164)
+                                    [TEXT] Eye Test: "Eye Test"
+                                    [TEXT] Ethan Clark: "Ethan Clark"
+                                    [TEXT] Dr. Batra: "Dr. Batra"
+                                [FRAME] div (1590:52168)
+                                  [LINE] Line 2 (1590:52169)
+                                [FRAME] div (1590:52170)
+                                  [LINE] Line 2 (1590:52171)
+                                  [FRAME] div (1590:52172)
+                                    [TEXT] Eye Test: "Eye Test"
+                                    [TEXT] Sara Fernandes: "Sara Fernandes"
+                                    [TEXT] Dr. Vikram: "Dr. Vikram"
+                                [FRAME] div (1590:52176)
+                                  [LINE] Line 2 (1590:52177)
+                                  [FRAME] Frame 478 (1590:52178)
+                                    [FRAME] div (1590:52179)
+                                      [TEXT] Eye Test: "Eye Test"
+                                      [TEXT] Lucas Martin: "Lucas Martin"
+                                      [TEXT] Dr. Vikram: "Dr. Vikram"
+                                [FRAME] div (1590:52183)
+                                  [LINE] Line 2 (1590:52184)
+                                  [FRAME] div (1590:52185)
+                                    [TEXT] Eye Test: "Eye Test"
+                                    [TEXT] Tao Lin: "Tao Lin"
+                                    [TEXT] Dr. Vikram: "Dr. Vikram"
+                                    [LINE] Line 7 (1590:52189)
+                                  [FRAME] div (1590:52190)
+                                    [TEXT] Eye Test: "Eye Test"
+                                    [TEXT] Mia Schmidt: "Mia Schmidt"
+                                    [TEXT] Dr. Vikram: "Dr. Vikram"
+                                [FRAME] div (1590:52194)
+                                  [LINE] Line 2 (1590:52195)
+                                [FRAME] div (1590:52196)
+                                  [LINE] Line 2 (1590:52197)
+                                  [FRAME] Frame 478 (1590:52198)
+                                    [FRAME] div (1590:52199)
+                                      [TEXT] Eye Test: "Eye Test"
+                                      [TEXT] William Evans: "William Evans"
+                                      [TEXT] Dr. Batra: "Dr. Batra"
+                                      [LINE] Line 7 (1590:52203)
+                                    [FRAME] div (1590:52204)
+                                      [TEXT] Eye Test: "Eye Test"
+                                      [TEXT] Saanvi Iyer: "Saanvi Iyer"
+                                      [TEXT] Dr. Batra: "Dr. Batra"
+                              [FRAME] Tues (1590:52208)
+                                [FRAME] div (1590:52209)
+                                  [TEXT] Tue - 15/7/2025: "Tue - 15/7/2025"
+                                [FRAME] div (1590:52211)
+                                  [LINE] Line 2 (1590:52212)
+                                  [FRAME] div (1590:52213)
+                                    [TEXT] Eye Test: "Eye Test"
+                                    [TEXT] Benjamin Hall: "Benjamin Hall"
+                                    [TEXT] Dr. Batra: "Dr. Batra"
+                                [FRAME] div (1590:52217)
+                                  [LINE] Line 2 (1590:52218)
+                                  [FRAME] Frame 479 (1590:52219)
+                                    [FRAME] div (1590:52220)
+                                      [TEXT] Eye Test: "Eye Test"
+                                      [TEXT] Leila Azizi: "Leila Azizi"
+                                      [TEXT] Dr. Batra: "Dr. Batra"
+                                      [LINE] Line 7 (1590:52224)
+                                    [FRAME] div (1590:52225)
+                                      [TEXT] Eye Test: "Eye Test"
+                                      [TEXT] Tara Menon: "Tara Menon"
+                                      [TEXT] Dr. Batra: "Dr. Batra"
+                                [FRAME] div (1590:52229)
+                                  [LINE] Line 2 (1590:52230)
+                                [FRAME] div (1590:52231)
+                                  [LINE] Line 2 (1590:52232)
+                                  [FRAME] div (1590:52233)
+                                    [TEXT] Eye Test: "Eye Test"
+                                    [TEXT] Mila Kowalski: "Mila Kowalski"
+                                    [TEXT] Dr. Vikram: "Dr. Vikram"
+                                [FRAME] div (1590:52237)
+                                  [LINE] Line 2 (1590:52238)
+                                [FRAME] div (1590:52239)
+                                  [LINE] Line 2 (1590:52240)
+                                  [FRAME] div (1590:52241)
+                                    [TEXT] Eye Test: "Eye Test"
+                                    [TEXT] Mia jonas: "Mia jonas"
+                                    [TEXT] Dr. Vikram: "Dr. Vikram"
+                                [FRAME] div (1590:52245)
+                                  [LINE] Line 2 (1590:52246)
+                                  [FRAME] div (1590:52247)
+                                    [TEXT] Eye Test: "Eye Test"
+                                    [TEXT] Mateo García: "Mateo García"
+                                    [TEXT] Dr. Batra: "Dr. Batra"
+                              [FRAME] Wed (1590:52251)
+                                [FRAME] div (1590:52252)
+                                  [TEXT] Wed - 16/7/2025: "Wed - 16/7/2025"
+                                [FRAME] div (1590:52254)
+                                  [LINE] Line 2 (1590:52255)
+                                  [FRAME] div (1590:52256)
+                                    [TEXT] Eye Test: "Eye Test"
+                                    [TEXT] Henry Coleman: "Henry Coleman"
+                                    [TEXT] Dr. Batra: "Dr. Batra"
+                                [FRAME] div (1590:52260)
+                                  [LINE] Line 2 (1590:52261)
+                                  [FRAME] div (1590:52262)
+                                    [TEXT] Eye Test: "Eye Test"
+                                    [TEXT] Sophie Adams: "Sophie Adams"
+                                    [TEXT] Dr. Batra: "Dr. Batra"
+                                [FRAME] div (1590:52266)
+                                  [LINE] Line 2 (1590:52267)
+                                  [FRAME] div (1590:52268)
+                                    [TEXT] Eye Test: "Eye Test"
+                                    [TEXT] Leo Takahashi: "Leo Takahashi"
+                                    [TEXT] Dr. Vikram: "Dr. Vikram"
+                                [FRAME] div (1590:52272)
+                                  [LINE] Line 2 (1590:52273)
+                                  [FRAME] div (1590:52274)
+                                    [TEXT] Eye Test: "Eye Test"
+                                    [TEXT] Amelia Müller: "Amelia Müller"
+                                    [TEXT] Dr. Batra: "Dr. Batra"
+                                [FRAME] div (1590:52278)
+                                  [LINE] Line 2 (1590:52279)
+                                [FRAME] div (1590:52280)
+                                  [LINE] Line 2 (1590:52281)
+                                  [FRAME] div (1590:52282)
+                                    [TEXT] Eye Test: "Eye Test"
+                                    [TEXT] Daniel Novak: "Daniel Novak"
+                                    [TEXT] Dr. Batra: "Dr. Batra"
+                                [FRAME] div (1590:52286)
+                                  [LINE] Line 2 (1590:52287)
+                                  [FRAME] div (1590:52288)
+                                    [TEXT] Eye Test: "Eye Test"
+                                    [TEXT] Hugo Costa: "Hugo Costa"
+                                    [TEXT] Dr. Batra: "Dr. Batra"
+                              [FRAME] thu (1590:52292)
+                                [FRAME] div (1590:52293)
+                                  [TEXT] Thu - 17/7/2025: "Thu - 17/7/2025"
+                                [FRAME] div (1590:52295)
+                                  [LINE] Line 2 (1590:52296)
+                                  [FRAME] div (1590:52297)
+                                    [TEXT] Eye Test: "Eye Test"
+                                    [TEXT] Oscar Lefevre: "Oscar Lefevre"
+                                    [TEXT] Dr. Vikram: "Dr. Vikram"
+                                [FRAME] div (1590:52301)
+                                  [LINE] Line 2 (1590:52302)
+                                  [FRAME] div (1590:52303)
+                                    [TEXT] Eye Test: "Eye Test"
+                                    [TEXT] Chloe Dupont: "Chloe Dupont"
+                                    [TEXT] Dr. Batra: "Dr. Batra"
+                                [FRAME] div (1590:52307)
+                                  [LINE] Line 2 (1590:52308)
+                                [FRAME] div (1590:52309)
+                                  [LINE] Line 2 (1590:52310)
+                                  [FRAME] div (1590:52311)
+                                    [TEXT] Eye Test: "Eye Test"
+                                    [TEXT] Elena Popescu: "Elena Popescu"
+                                    [TEXT] Dr. Batra: "Dr. Batra"
+                                [FRAME] div (1590:52315)
+                                  [LINE] Line 2 (1590:52316)
+                                  [FRAME] Frame 479 (1590:52317)
+                                    [FRAME] div (1590:52318)
+                                      [TEXT] Eye Test: "Eye Test"
+                                      [TEXT] Jonas Becker: "Jonas Becker"
+                                      [TEXT] Dr. Batra: "Dr. Batra"
+                                      [LINE] Line 7 (1590:52322)
+                                    [FRAME] div (1590:52323)
+                                      [TEXT] Eye Test: "Eye Test"
+                                      [TEXT] Chloe Dupont: "Chloe Dupont"
+                                      [TEXT] Dr. Batra: "Dr. Batra"
+                                [FRAME] div (1590:52327)
+                                  [LINE] Line 2 (1590:52328)
+                                  [FRAME] div (1590:52329)
+                                    [TEXT] Eye Test: "Eye Test"
+                                    [TEXT] Kai Nakamura: "Kai Nakamura"
+                                    [TEXT] Dr. Vikram: "Dr. Vikram"
+                                [FRAME] div (1590:52333)
+                                  [LINE] Line 2 (1590:52334)
+                                  [FRAME] Frame 479 (1590:52335)
+                                    [FRAME] div (1590:52336)
+                                      [TEXT] Eye Test: "Eye Test"
+                                      [TEXT] Aisha Noor: "Aisha Noor"
+                                      [TEXT] Dr. Vikram: "Dr. Vikram"
+                                      [LINE] Line 7 (1590:52340)
+                                    [FRAME] div (1590:52341)
+                                      [TEXT] Eye Test: "Eye Test"
+                                      [TEXT] Tara Menon: "Tara Menon"
+                                      [TEXT] Dr. Vikram: "Dr. Vikram"
+                        [LINE] Line 6 (1590:52345)
+              [VECTOR] Line 5 (1590:52346)
+            [FRAME] Frame 478 (1590:52347)
+              [FRAME] Frame 473 (1590:52348)
+                [RECTANGLE] Rectangle 12 (1590:52349)
+                [TEXT] Completed: "Completed"
+              [FRAME] Frame 476 (1590:52351)
+                [RECTANGLE] Rectangle 12 (1590:52352)
+                [TEXT] Cancelled: "Cancelled"
+              [FRAME] Frame 474 (1590:52354)
+                [RECTANGLE] Rectangle 12 (1590:52355)
+                [TEXT] Pending: "Pending"
+              [FRAME] Frame 475 (1590:52357)
+                [RECTANGLE] Rectangle 12 (1590:52358)
+                [TEXT] No Show: "No Show"
